@@ -1,8 +1,8 @@
 # Lime
 
-[![Android](https://img.shields.io/badge/Android-12%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![Android](https://img.shields.io/badge/Android-16%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![LSPosed](https://img.shields.io/badge/LSPosed-Modern%20API%20102-7B61FF)](https://github.com/LSPosed/LSPosed/wiki/Develop-Xposed-Modules-Using-Modern-Xposed-API)
-[![Version](https://img.shields.io/badge/version-1.0.0-1677FF)](https://github.com/)
+[![Version](https://img.shields.io/badge/version-1.1.0-1677FF)](https://github.com/)
 
 ## Look in my eyes！
 
@@ -21,7 +21,7 @@ Lime 不采集、保存或上传前摄画面，也不修改 ColorOS 原生检测
 - 支持应用黑名单：黑名单应用不检测、不模糊；Lime 自身只检测、不模糊。
 - 支持摘戴眼镜、短暂移开面部后的信号恢复。
 - 支持暂停 5 分钟、Debug 实时距离、通知栏快捷瓷贴和最近任务隐藏。
-- 支持 Android 12 及以上，针对一加 PLZ110 / ColorOS 17 进行验证。
+- 支持 Android 16 及以上，针对一加 PLZ110 / ColorOS 17 进行验证。
 - 首次打开提供使用引导，检查 LSPosed 连接、悬浮窗和通知权限。
 
 ## 背景
@@ -129,7 +129,7 @@ Lime 不申请相机、网络或存储权限，不保存原始图像。日常只
 
 - [LSPosed modern Xposed API](https://github.com/LSPosed/LSPosed/wiki/Develop-Xposed-Modules-Using-Modern-Xposed-API)
 - [AndroidX / Jetpack Compose](https://developer.android.com/jetpack/compose)
-- [COUI](https://suqi8.github.io/coui/zh_CN/guide/getting-started)
+- [COUI-Kit](https://github.com/ItosEO/COUI-Kit)
 
 应用内「关于 → 开源致谢」页面提供依赖版本、许可证和离线许可文本。
 
