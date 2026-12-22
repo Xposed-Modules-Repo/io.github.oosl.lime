@@ -2,6 +2,7 @@
 
 [![Android](https://img.shields.io/badge/Android-16%2B-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
 [![LSPosed](https://img.shields.io/badge/LSPosed-Modern%20API%20102-7B61FF)](https://github.com/LSPosed/LSPosed/wiki/Develop-Xposed-Modules-Using-Modern-Xposed-API)
+[![Telegram](https://img.shields.io/badge/Follow-Telegram-blue.svg?logo=telegram)](https://t.me/ColorOS_Tool)
 
 ## Look in my eyes！
 
